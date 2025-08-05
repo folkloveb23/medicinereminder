@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "1082517530912",
+    "firebase_url": "https://medication-reminder-c929d-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "medication-reminder-c929d",
+    "storage_bucket": "medication-reminder-c929d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1082517530912:android:7f1f1fb966a05e066f0f45",
+        "android_client_info": {
+          "package_name": "com.example.medicinereminder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_dYCvutF_E4E0P7hpNb1J8gGi0a0CVP8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1082517530912:android:e60b877851ab9f9c6f0f45",
+        "android_client_info": {
+          "package_name": "com.mycompany.medicinereminder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_dYCvutF_E4E0P7hpNb1J8gGi0a0CVP8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
